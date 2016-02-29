@@ -7,7 +7,7 @@ Welcome to the distributed-mobile-memo (*dmm*, for short) wiki!
 **Table of Contents**
 
 - [Project Summary]()
-- [Build from Source]()
+- [Build from Source](https://github.com/hengxin/distributed-mobile-memo/wiki/Build-from-Source)
 - [Run on Phones]()
   - [Without global real-time]()
   - [With global real-time]()
