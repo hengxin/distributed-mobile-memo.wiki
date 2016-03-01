@@ -9,7 +9,6 @@ Welcome to the distributed-mobile-memo (*dmm*, for short) wiki!
 - [Project Summary]()
 - [Build from Source](https://github.com/hengxin/distributed-mobile-memo/wiki/Build-from-Source)
 - [Run on Phones](https://github.com/hengxin/distributed-mobile-memo/wiki/Run-on-Phones)
-  - [Mode: Without Global Real-Time](https://github.com/hengxin/distributed-mobile-memo/wiki/Run-on-Phones#mode-without-global-real-time)
-  - [Mode: With Global Real-Time](https://github.com/hengxin/distributed-mobile-memo/wiki/Run-on-Phones#mode-with-global-real-time)
+- [Offline Analysis](https://github.com/hengxin/distributed-mobile-memo/wiki/Offline-Analysis)
 - [Use as Library]()
 
