@@ -1,8 +1,10 @@
-## To Run
+## To Launch `dmm`
 > *Refer to [Running on a device](http://developer.android.com/tools/building/building-studio.html#RunningOnDeviceStudio).*
 
 - Make sure that your devices are connected via USB.
 - `Run > Run [Shift + F10]` (or `Run > Debug`) to install and run the application.
+
+## To Run `dmm`
 
 ### Login 
 Once `dmm` is installed and launched, a `login` screen pops up.
@@ -48,3 +50,5 @@ This tab allows to configure and run a benchmark for `dmm`.
 - `value range: [0, INPUT)`: default value is 5, meaning that the possible values of the registers are 0, 1, 2, 3, and 4.
 
 Then fire the `RUN BENCHMARK` button.
+
+When the benchmark finishes, executions are stored as file /sdcard/execution.txt in each phone. In addition, remember to stop `io.github.hengxin.distributed_mobile_memo.pc.timing.PCTimeOracle` if necessary.
