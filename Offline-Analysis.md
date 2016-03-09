@@ -1,12 +1,21 @@
 ## Overview
 The offline analysis of executions may be both space-consuming and time-consuming. So we collect executions from separate mobile phones and analyze them in a PC host.
 
-## Collect Executions
+All the analysis tasks are in class `pc.analysis.script.AllInOne`. Run it with two program arguments: one for path of adb, and another for path of storing data. 
+
+> For example, in my Windows system, they are `C:\AndroidSDK\platform-tools\adb.exe` and `D:\AndroidStudioProjects\Distributed-Mobile-Memo\app\src\experimental-data`, respectively; in Ubuntu, they are `` and ``, respectively.
+
+## Collect Executions and Preprocessing
 Executions are stored as file `/sdcard/execution.txt` in each phone.
 
 ## Read Latency
-### Preprocessing
+
 ### Evaluation
+
 ## Verification
 
 ## Quantification
+
+### Quantifying 2AM executions (`Quantifying2Atomicity`)
+
+### Quantifying RWN executions (`QuantifyingRWN`)
