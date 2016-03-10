@@ -3,12 +3,8 @@
 ## Eventually Consistent Data Storage
 
 We implement the classic `R + W < N` protocol for eventually consistent data storage.
-Given `N`, `R` and `W` are chosen as follows:
-
-- If `N` is even, `R = N / 2 - 1; W = N / 2`.
-- If `N` is odd, `R = W = (N - 1) / 2`.
-
-(Note: In Java, we have `W = N / 2; R = N - 1 - W;`, regardless of parity of `N`).
+Given `N`, `R` and `W` are chosen as W = \lfloor N / 2 \rfloor and R = N - 1 - W.
+(Note: In Java, it is `W = N / 2; R = N - 1 - W;`).
 
 ## Benchmark for Comparison
 
