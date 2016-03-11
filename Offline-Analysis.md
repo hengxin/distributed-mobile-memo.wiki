@@ -18,4 +18,13 @@ Executions are stored as file `/sdcard/execution.txt` in each phone.
 
 ### Quantifying 2AM executions (`Quantifying2Atomicity`)
 
+#### Methodology for quantifying 2AM executions with respect to atomicity
+
 ### Quantifying RWN executions (`QuantifyingRWN`)
+
+#### Methodology for quantifying RWN executions with respect to atomicity
+
+#### Algorithm for quantifying RWN executions with respect to atomicity
+
+1. Order all the writes by their start-time timestamps (i.e., program order).
+2. Order all the reads by their start-time timestamps.
