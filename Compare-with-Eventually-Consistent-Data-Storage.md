@@ -6,7 +6,7 @@
 We implement the classic `R + W <= N` protocol for eventually consistent data storage.
 
 ### The anti-entropy mechanism
-In our RWN protocol each write operation sends its value (associated with a version) to all N replicas, which will eventually receive it. This effectively simulates the anti-entropy mechanism employed by, for instance, Amazon's Dynamo.
+In our RWN protocol each write operation sends its value (associated with a version) to all N replicas, which will eventually receive it. Thus we do not need additional anti-entropy mechanisms such as gossip [] or read repair [].
 
 ## Benchmark for Comparison
 
