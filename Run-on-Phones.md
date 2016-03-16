@@ -32,8 +32,12 @@ The tip text now reads `Permission granted. Now you can poll time from PC.`.
 
 #### `Add` 
 Add the ips of all the phones involved in `dmm` one by one. 
-#### `Batch`
+#### `Load from File`
 - [ ] batch add for debug; group file
+
+### `QUORUM` Tab
+In this page, 
+- [ ] todo
 
 ### `MEMO` Tab
 The prototype `dmm` supports three kinds of operations: `read`, `write`, and `delete`.
