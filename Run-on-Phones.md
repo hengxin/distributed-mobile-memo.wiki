@@ -3,6 +3,7 @@
 
 - Make sure that your devices are connected via USB.
 - `Run > Run [Shift + F10]` (or `Run > Debug`) to install and run the application.
+- // TODO: Notice that we set `android:largeHeap="true"` in `AndroidManifest.xml`.
 
 ## To Run `dmm`
 
@@ -37,7 +38,7 @@ The tip text now reads `Connection to PC has been established. Wait for Authoriz
     -XX:GCPauseIntervalMillis=200
     -XX:+UseStringDeduplication
     -XX:-UseGCOverheadLimit
-    -Xms3072m
+    -Xms2048m
     -Xmx4096m        
     ```
 
