@@ -25,8 +25,21 @@ Simply skip this `TIMING` tab.
 To enable this mode, 
 - Push the `START POLLING` button.          
 The tip text now reads `Connection to PC has been established. Wait for Authorization.`.
-- Run `io.github.hengxin.distributed_mobile_memo.pc.timing.PCTimeOracle` ***with*** one command line argument for the path of `adb` (e.g., `/home/hengxin/Android/Sdk/platform-tools/adb` in my Ubuntu system and `C:\AndroidSDK\platform-tools\adb.exe` in my Win system).             
-The tip text now reads `Permission granted. Now you can poll time from PC.`.
+- Run `io.github.hengxin.distributed_mobile_memo.pc.timing.PCTimeOracle`. The tip text now reads `Permission granted. Now you can poll time from PC.`.
+  - Program arguments: 
+    - path of `adb` (e.g., `/home/hengxin/Android/Sdk/platform-tools/adb` in Ubuntu; `C:\AndroidSDK\platform-tools\adb.exe` in Wins).
+  - VM options: 
+
+    ```
+    -XX:+DisableExplicitGC
+    -XX:+UseG1GC
+    -XX:MaxGCPauseMillis=20
+    -XX:GCPauseIntervalMillis=200
+    -XX:+UseStringDeduplication
+    -XX:-UseGCOverheadLimit
+    -Xms3072m
+    -Xmx4096m        
+    ```
 
 ### `GROUP` Tab
 
