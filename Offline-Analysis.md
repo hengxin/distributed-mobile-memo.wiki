@@ -1,9 +1,25 @@
 ## Overview
 The offline analysis of executions may be both space-consuming and time-consuming. So we collect executions from separate mobile phones and analyze them in a PC host.
 
-All the analysis tasks are in class `pc.analysis.script.AllInOne`. Run it with two program arguments: one for path of adb, and another for path of storing data. 
+### Offline Analysis
+All the analysis tasks are in class `pc.analysis.script.AllInOne`. 
+Run `AllInOne`:
+  - Program arguments: one for path of adb, and the one for path of storing data:
+    - In Ubuntu, e.g., `/home/hengxin/Android/Sdk/platform-tools/adb` and `/home/hengxin/android-studio-projects/distributed-mobile-memo/app/src/experimental-data`;
+    - In Windows, e.g., `C:\AndroidSDK\platform-tools\adb.exe` and `D:\AndroidStudioProjects\Distributed-Mobile-Memo\app\src\experimental-data`.
+ 
+  - VM options: 
 
-> For example, in my Windows system, they are `C:\AndroidSDK\platform-tools\adb.exe` and `D:\AndroidStudioProjects\Distributed-Mobile-Memo\app\src\experimental-data`, respectively; in Ubuntu, they are `` and ``, respectively.
+    ```
+    -XX:+DisableExplicitGC
+    -XX:+UseG1GC
+    -XX:MaxGCPauseMillis=50
+    -XX:GCPauseIntervalMillis=200
+    -XX:+UseStringDeduplication
+    -XX:-UseGCOverheadLimit
+    -Xms3072m
+    -Xmx4096m        
+    ```
 
 ## Collect Executions and Preprocessing
 Executions are stored as file `/sdcard/execution.txt` in each phone.
