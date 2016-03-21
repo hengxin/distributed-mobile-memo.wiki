@@ -14,7 +14,15 @@ In our RWN protocol each write operation sends its value (associated with a vers
 Each reader issues 200,000 read operations at a Poisson rate `\lambda = 50`. The latency variance is set to 10 ms. 
 
 ### Tuning of R + W <= N
-We tune the configurations of R + W <= N as follows: 3 + 2 = 5, 2 + 3 = 5, 2 + 2 < 5, 1 + 2 < 5, 1 + 3 < 5, 2 + 1 = 3, 1 + 2 = 3, and 1 + 1 < 3.
+We tune the configurations of R + W <= N as follows: 
+- [ ] 3 + 2 = 5, doing
+- [x] 2 + 3 = 5, 2016-03-20
+- [x] 2 + 2 < 5, 2016-03-21
+- [ ] 1 + 2 < 5, 
+- [ ] 1 + 3 < 5, 
+- [ ] 2 + 1 = 3, 
+- [ ] 1 + 2 = 3, and 
+- [ ] 1 + 1 < 3.
 
 ## Experimental Results
 
