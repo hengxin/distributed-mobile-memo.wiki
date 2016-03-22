@@ -15,11 +15,23 @@ Each reader issues 200,000 read operations at a Poisson rate `\lambda = 50`. The
 
 ### Tuning of R + W <= N
 We tune the configurations of R + W <= N as follows: 
-- [x] 3 + 2 = 5, 2016-03-21 22:30 running done; quantifying ...
-- [x] 2 + 3 = 5, End: 2016-03-20
-- [x] 2 + 2 < 5, End: 2016-03-21 12:00
+
+Replication factor = 5:
+- [ ] 3 + 3 > 5 (2-atomicity),
+- [x] 3 + 2 = 5, 
+  - Running: Done@2016-03-21 22:30; 
+  - Quantifying: Start@2016-03-21 23:00, Done@2016-03-22 08:00
+- [x] 2 + 3 = 5, 
+  - Running&Quantifying: End@2016-03-20
+- [x] 2 + 2 < 5, 
+  - Running&Quantifying: End@2016-03-21 12:00
 - [ ] 1 + 2 < 5, 
-- [ ] 1 + 3 < 5, Start: 2016-30-21 23:00; running
+- [ ] 1 + 3 < 5, 
+  - Running: Start@2016-30-22 12:00; End@
+  - Quantifying: Start@ ; End@
+
+Replication factor = 3:
+- [ ] 2 + 2 > 3 (2-atomicity),
 - [ ] 2 + 1 = 3, 
 - [ ] 1 + 2 = 3, and 
 - [ ] 1 + 1 < 3.
