@@ -30,7 +30,7 @@ Replication factor = 5:
   - Running&Quantifying: End@2016-03-21 12:00
 - [ ] 1 + 2 < 5, 
 - [ ] 1 + 3 < 5, 
-  - Running: Start@2016-30-22 18:00; End@
+  - Running: Start@2016-30-22 22:00; End@
   - Quantifying: Start@ ; End@
 
 Replication factor = 3:
