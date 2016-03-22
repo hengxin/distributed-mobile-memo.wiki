@@ -14,11 +14,14 @@ In our RWN protocol each write operation sends its value (associated with a vers
 Each reader issues 200,000 read operations at a Poisson rate `\lambda = 50`. The latency variance is set to 10 ms. 
 
 ### Tuning of R + W <= N
+
+*Note:* When R > W, the number of write operations issued should be increased.
+
 We tune the configurations of R + W <= N as follows: 
 
 Replication factor = 5:
 - [ ] 3 + 3 > 5 (2-atomicity),
-- [x] 3 + 2 = 5, 
+- [x] 3 + 2 = 5 (#W = ?), 
   - Running: Done@2016-03-21 22:30; 
   - Quantifying: Start@2016-03-21 23:00, Done@2016-03-22 08:00
 - [x] 2 + 3 = 5, 
@@ -27,12 +30,12 @@ Replication factor = 5:
   - Running&Quantifying: End@2016-03-21 12:00
 - [ ] 1 + 2 < 5, 
 - [ ] 1 + 3 < 5, 
-  - Running: Start@2016-30-22 12:00; End@
+  - Running: Start@2016-30-22 18:00; End@
   - Quantifying: Start@ ; End@
 
 Replication factor = 3:
 - [ ] 2 + 2 > 3 (2-atomicity),
-- [ ] 2 + 1 = 3, 
+- [ ] 2 + 1 = 3 (#W = ), 
 - [ ] 1 + 2 = 3, and 
 - [ ] 1 + 1 < 3.
 
