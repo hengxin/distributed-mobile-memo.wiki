@@ -29,9 +29,11 @@ Replication factor = 5:
 - [x] 2 + 2 < 5, 
   - Running&Quantifying: End@2016-03-21 12:00
 - [ ] 1 + 2 < 5, 
-- [ ] 1 + 3 < 5, 
-  - Running: Start@2016-30-22 22:00; End@
-  - Quantifying: Start@ ; End@
+  - Running: Start@2016-03-23 10:00; End@2016-03-23 ???
+  - Quantifying: Start@2016-03-23 ???; End@2016-03-23 ???
+- [x] 1 + 3 < 5, 
+  - Running: Start@2016-03-22 22:00; End@2016-03-23 09:00
+  - Quantifying: Start@2016-03-23 10:00; End@2016-03-23 19:00???
 
 Replication factor = 3:
 - [ ] 2 + 2 > 3 (2-atomicity),
