@@ -20,9 +20,11 @@ Each reader issues 200,000 read operations at a Poisson rate `\lambda = 50`. The
 We tune the configurations of R + W <= N as follows: 
 
 Replication factor = 5:
-- [ ] 3 + 3 > 5 (atomicity)
+- [ ] 3 + 3 > 5 (atomicity) (#W = 410,000)
+  - [ ] Running: 
+  - [ ] Quantifying:
 - [ ] 3 + 3 > 5 (2-atomicity) (#W = 205,000)
-  - [ ] `Running`: Start@2016-03-23 22:30, Done@???
+  - [x] Running: Start@2016-03-23 22:30, Done@2016-03-24 12:00
   - [ ] Quantifying:
 - [x] 3 + 2 = 5 (#W = ?)
   - [x] Running: Done@2016-03-21 22:30; 
@@ -37,6 +39,9 @@ Replication factor = 5:
 - [ ] 1 + 3 < 5
   - [x] Running: Start@2016-03-22 22:00; End@2016-03-23 09:00
   - [ ] Quantifying: Quantifying2Atomicity: Start@2016-03-23 10:00; End@2016-03-23 12:00；QuantifyingRWN: Start@2016-03-24 10:00; End@2016-03-24 ???.)
+- [ ] 1 + 4 = 5
+  - [ ] `Running`: Start@2016-03-24 12:30; End@???
+  - [ ] Quantifying:
 
 Replication factor = 3:
 - [ ] 2 + 2 > 3 (2-atomicity),
