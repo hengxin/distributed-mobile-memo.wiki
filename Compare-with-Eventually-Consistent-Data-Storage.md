@@ -40,7 +40,7 @@ Replication factor = 5:
   - [x] Running: Start@2016-03-22 22:00; End@2016-03-23 09:00
   - [ ] Quantifying: Quantifying2Atomicity: Start@2016-03-23 10:00; End@2016-03-23 12:00；QuantifyingRWN: Start@2016-03-24 10:00; End@2016-03-24 ???.)
 - [ ] 1 + 4 = 5
-  - [ ] `Running`: Start@2016-03-24 12:30; End@???
+  - [ ] `Running`: Start@2016-03-24 17:30; End@???
   - [ ] Quantifying:
 
 Replication factor = 3:
