@@ -21,7 +21,7 @@ We tune the configurations of R + W <= N as follows:
 
 Replication factor = 5:
 - [ ] 3 + 3 > 5 (atomicity) (#W = 450,000)
-  - [ ] `Running`: Start@2016-03-25 10:30, Done@2016-03-???
+  - [ ] `Running`: Start@2016-03-27 21:30, Done@2016-03-???
   - [ ] Quantifying:
 - [x] 3 + 3 > 5 (2-atomicity) (#W = 205,000)
   - [x] Running: Start@2016-03-23 22:30, Done@2016-03-24 12:00
@@ -48,8 +48,8 @@ Replication factor = 3:
   - [x] Running: Start@2016-03-26 18:00; End@2016-03-27 00:00
   - [x] Quantifying: Start@2016-03-27 10:30; End@2016-03-27 11:20
 - [ ] 2 + 1 = 3 (#W = 300,000)
-  - [ ] `Running`: Start@2016-03-27 10:30; End@2016-03-27 
-  - [ ] Quantifying: Start@2016-03-???; End@2016-03-???
+  - [x] Running: Start@2016-03-27 10:30; End@2016-03-27 19:00
+  - [ ] `Quantifying`: Start@2016-03-27 21:00; End@2016-03-???
 - [ ] 1 + 2 = 3, and 
 - [ ] 1 + 1 < 3.
 
