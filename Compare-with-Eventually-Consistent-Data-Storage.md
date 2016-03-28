@@ -53,9 +53,9 @@ Replication factor = 3:
 - [x] 2 + 1 = 3 (#W = 300,000)
   - [x] Running: Start@2016-03-27 10:30; End@2016-03-27 19:00
   - [x] Quantifying: Start@2016-03-27 21:00; End@2016-03-27 23:30
-- [ ] 1 + 2 = 3
+- [x] 1 + 2 = 3
   - [x] Running: Start@2016-03-27 23:00; End@2016-03-28 09:00
-  - [ ] `Quantifying`: Start@2016-03-28 10:30; End@2016-03-28 ???
+  - [x] Quantifying: Start@2016-03-28 10:30; End@2016-03-28 12:30
 - [ ] 1 + 1 < 3
   - [ ] Running: Start@2016-03-; End@2016-03-
   - [ ] Quantifying: Start@2016-03-; End@2016-03-
