@@ -6,4 +6,11 @@
   - [x] Running: Start@2016-03-29 13:00; End@2016-03-29 21:00
   - [ ] `Quantifying`: Start@2016-03-29 22:00; End@2016-03-29 ???
 
+## Replica Factor = 5
+
+Replication factor = 5:
+- [ ] 3 + 3 > 5 (atomicity) (#W = 450,000)
+  - [ ] `Running`: Start@2016-03-29 22:30, Done@2016-03-???
+  - [ ] Quantifying: Start@2016-03 , Done@2016-03-
+
 # Quorum System
