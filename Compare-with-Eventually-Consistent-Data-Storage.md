@@ -44,9 +44,9 @@ Replication factor = 5:
   - [x] Quantifying: Start@2016-03-25 10:00; End@2016-03-26 19:00
 
 Replication factor = 3:
-- [ ] 2 + 2 > 3 (atomicity) (#W = 450,000)
+- [x] 2 + 2 > 3 (atomicity) (#W = 450,000)
   - [x] Running: Start@2016-03-28 10:30; End@2016-03-28 22:00
-  - [ ] `Quantifying`: Start@2016-03-30 09:30; End@2016-03-30 ???
+  - [x] Quantifying: Start@2016-03-30 09:30; End@2016-03-30 10:00
 - [x] 2 + 2 > 3 (2-atomicity)
   - [x] Running: Start@2016-03-26 18:00; End@2016-03-27 00:00
   - [x] Quantifying: Start@2016-03-27 10:30; End@2016-03-27 11:20
