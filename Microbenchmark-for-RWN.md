@@ -3,8 +3,8 @@
 ## Replica Factor = 3
 
 - [ ] 2 + 2 > 3 (atomicity) (#W = 450,000)
-  - [ ] `Running`: Start@2016-03-30 12:30; End@2016-03-???
-  - [ ] Quantifying: Start@2016-03-; End@2016-03-
+  - [ ] Running: Start@2016-04-; End@2016-04-???
+  - [ ] Quantifying: Start@2016-04-; End@2016-04-
 
 - [x] 1 + 2 = 3 (#W = 250,000)
   - [x] Running: Start@2016-03-29 13:00; End@2016-03-29 21:00
