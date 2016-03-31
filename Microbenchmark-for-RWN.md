@@ -10,8 +10,8 @@
   - [x] Running: Start@2016-03-29 13:00; End@2016-03-29 21:00
   - [x] Quantifying: Start@2016-03-29 22:00; End@2016-03-29 24:00
 
-- [] 2 + 1 = 3
-  - [ ] Running: Start@2016-03; End@2016-03-
+- [ ] 2 + 1 = 3
+  - [ ] `Running`: Start@2016-03-31 10:00; End@2016-03-???
   - [ ] Quantifying: Start@2016-03-; End@2016-03
 
 ## Replica Factor = 5
