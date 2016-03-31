@@ -11,8 +11,12 @@
   - [x] Quantifying: Start@2016-03-29 22:00; End@2016-03-29 24:00
 
 - [ ] 2 + 1 = 3
-  - [ ] `Running`: Start@2016-03-31 10:00; End@2016-03-???
-  - [ ] Quantifying: Start@2016-03-; End@2016-03
+  - [x] Running: Start@2016-03-31 10:00; End@2016-03-31 18:00
+  - [ ] `Quantifying`: Start@2016-03-; End@2016-03
+
+- [ ] 1 + 1 < 3 (#W = 250,000)
+  - [ ] `Running`: Start@2016-03-31 18:30; End@2016-04-01 ???
+  - [ ] Quantifying: Start@2016-04-0; End@2016-04-0
 
 ## Replica Factor = 5
 
