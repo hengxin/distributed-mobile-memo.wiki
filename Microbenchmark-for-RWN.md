@@ -10,13 +10,13 @@
   - [x] Running: Start@2016-03-29 13:00; End@2016-03-29 21:00
   - [x] Quantifying: Start@2016-03-29 22:00; End@2016-03-29 24:00
 
-- [ ] 2 + 1 = 3
+- [x] 2 + 1 = 3
   - [x] Running: Start@2016-03-31 10:00; End@2016-03-31 18:00
-  - [ ] `Quantifying`: Start@2016-03-; End@2016-03
+  - [x] Quantifying: Start@2016-03-31 20:00; End@2016-03-31 22:00
 
 - [ ] 1 + 1 < 3 (#W = 250,000)
-  - [ ] `Running`: Start@2016-03-31 18:30; End@2016-04-01 ???
-  - [ ] Quantifying: Start@2016-04-0; End@2016-04-0
+  - [x] Running: Start@2016-03-31 18:30; End@2016-04-01 02:00
+  - [ ] `Quantifying`: Start@2016-04-01 10:00; End@2016-04-01 ???
 
 ## Replica Factor = 5
 
@@ -25,8 +25,8 @@ Replication factor = 5:
   - [ ] Running: Start@2016-03-29 22:30, Done@2016-03-30 11:30
   - [ ] Quantifying: Start@2016-03-30 12:00, Done@2016-03-30 ???
 
-- [ ] 3 + 2 = 5 (#W = 300,000)
-  - [ ] Running: Start@2016-03-; End@2016-03-???
-  - [ ] Quantifying: Start@2016-03-, Done@2016-03-
+- [ ] 3 + 2 = 5 (#W = 200,000)
+  - [ ] `Running`: Start@2016-04-01 10:30; End@2016-04-0 ???
+  - [ ] Quantifying: Start@2016-04-, Done@2016-04-
 
 # Quorum System
