@@ -27,10 +27,14 @@ Replication factor = 5:
 
 - [ ] 2 + 3 = 5 (#W = 210,000  small???)
   - [x] Running: Start@2016-04-01 14:30; End@2016-04-02 00:00
-  - [ ] `Quantifying`: Start@2016-04-02 12:00, Done@2016-04-02 ???
+  - [x] Quantifying: Start@2016-04-02 12:00, Done@2016-04-02 21:30
 
 - [ ] 2 + 2 < 5 (#W = 250,000)
-  - [ ] `Running`: Start@2016-04-02 11:30; End@2016-04-02 ???
-  - [ ] Quantifying: Start@2016-04-02, Done@2016-04-
+  - [x] Running: Start@2016-04-02 11:30; End@2016-04-02 21:00
+  - [ ] `Quantifying`: Start@2016-04-02 22:30, Done@2016-04-0
+
+- [ ] 1 + 4 = 5 (#W = 800,000)
+  - [ ] `Running`: Start@2016-04-02 22:30; End@2016-04-03 ???
+  - [ ] Quantifying: Start@2016-04-03, Done@2016-04-0
 
 # Quorum System
