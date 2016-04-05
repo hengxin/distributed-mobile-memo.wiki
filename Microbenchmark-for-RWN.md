@@ -1,5 +1,13 @@
 # Contacting All, Waiting for Quorums
 
+## Replica Factor = 2
+
+- [ ] 2 + 2 > 2 (atomicity)
+- [ ] 2 + 2 > 2 (2-atomicity)
+- [ ] 2 + 1 > 2
+- [ ] 1 + 2 > 2
+- [ ] 1 + 1 = 2
+
 ## Replica Factor = 3
 
 - [ ] 2 + 2 > 3 (atomicity) (#W = 450,000)
@@ -22,11 +30,15 @@
 
 Replication factor = 5:
 - [ ] 3 + 3 > 5 (atomicity) (#W = 450,000)
-  - [ ] Running: Start@2016-03-29 22:30, Done@2016-03-30 11:30
-  - [ ] Quantifying: Start@2016-03-30 12:00, Done@2016-03-30 ???
+  - [ ] `Running`: Start@2016-04-05 10:30; Done@2016-04-0 ???
+  - [ ] Quantifying: Start@2016-04-0 ; Done@2016-04-0 
+
+- [ ] 3 + 3 > 5 (2-atomicity) (#W = 250,000)
+  - [ ] Running: Start@2016-04-0 ; Done@2016-04-0 
+  - [ ] Quantifying: Start@2016-04-0 ; Done@2016-04-0
 
 - [ ] 3 + 2 = 5 (#W = 300,000)
-  - [ ] `Running`: Start@2016-04-04 22:00, Done@2016-04-05 ???
+  - [x] Running: Start@2016-04-04 22:00, Done@2016-04-05 09:00
   - [ ] Quantifying: Start@2016-04-0 12:00, Done@2016-04-0 
 
 - [x] 2 + 3 = 5 (#W = 210,000  small???)
@@ -37,9 +49,9 @@ Replication factor = 5:
   - [x] Running: Start@2016-04-02 11:30; End@2016-04-02 21:00
   - [x] Quantifying: Start@2016-04-02 22:30, Done@2016-04-03 07:30 (not copied)
 
-- [ ] 1 + 4 = 5 (#W = 200,000)
+- [x] 1 + 4 = 5 (#W = 200,000)
   - [x] Running: Start@2016-04-02 23:00; End@2016-04-03 09:00
-  - [ ] `Quantifying`: Start@2016-04-04 17:00, Done@2016-04-04 ???
+  - [ ] `Quantifying`: Start@2016-04-05 10:00, Done@2016-04-05 ???
 
 - [ ] 1 + 3 `<` 5 (#W = 210,000)
   - [x] Running: Start@2016-04-03 22:30; End@2016-04-04 09:00
