@@ -29,12 +29,12 @@
 ## Replica Factor = 5
 
 Replication factor = 5:
-- [ ] 3 + 3 > 5 (atomicity) (#W = 450,000)
-  - [ ] `Running`: Start@2016-04-05 10:30; Done@2016-04-0 ???
-  - [ ] Quantifying: Start@2016-04-0 ; Done@2016-04-0 
+- [x] 3 + 3 > 5 (atomicity) (#W = 450,000)
+  - [x] Running: Start@2016-04-05 10:30; Done@2016-04-06 00:00
+  - [x] Quantifying (Not Needed): Start@2016-04-0 ; Done@2016-04-0 
 
 - [ ] 3 + 3 > 5 (2-atomicity) (#W = 250,000)
-  - [ ] Running: Start@2016-04-0 ; Done@2016-04-0 
+  - [ ] `Running`: Start@2016-04-06 11:30; Done@2016-04-06 ???
   - [ ] Quantifying: Start@2016-04-0 ; Done@2016-04-0
 
 - [ ] 3 + 2 = 5 (#W = 300,000)
@@ -53,12 +53,12 @@ Replication factor = 5:
   - [x] Running: Start@2016-04-02 23:00; End@2016-04-03 09:00
   - [x] Quantifying (RWN): Start@2016-04-05 10:00, Done@2016-04-05 18:00
 
-- [ ] 1 + 3 `<` 5 (#W = 210,000)
+- [x] 1 + 3 `<` 5 (#W = 210,000)
   - [x] Running: Start@2016-04-03 22:30; End@2016-04-04 09:00
-  - [ ] `Quantifying`: Start@2016-04-05 18:30; Done@2016-04-0
+  - [x] Quantifying: Start@2016-04-05 18:30; Done@2016-04-06 02:30
 
 - [ ] 1 + 2 `<` 5 (#W = 210,000)
   - [x] Running: Start@2016-04-04 11:00; End@2016-04-04 20:00
-  - [ ] Quantifying: Start@2016-04-04 ; Done@2016-04-0
+  - [ ] `Quantifying`: Start@2016-04-06 11:20 ; Done@2016-04-06 ???
 
 # Quorum System
