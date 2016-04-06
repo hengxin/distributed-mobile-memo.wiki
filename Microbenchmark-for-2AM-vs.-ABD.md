@@ -1,0 +1,41 @@
+# Microbenchmark for 2AM vs. ABD
+
+## Read Latency
+
+### rate = 1
+- [ ] replica = 2
+- [ ] replica = 3
+- [ ] replica = 4
+- [ ] replica = 5
+  - [ ] atomicity (#W = )
+    - [ ] Running: Start@2016-04-0 ;End@2016-04-0
+    - [ ] Quantifying: 
+  - [ ] 2-atomicity (#W = )
+    - [ ] Running: Start@2016-04-0 ;End@2016-04-0
+    - [ ] Quantifying: 
+
+### rate = 10
+- [ ] replica = 2
+- [ ] replica = 3
+- [ ] replica = 4
+- [ ] replica = 5
+  - [ ] atomicity (#W = )
+    - [ ] Running: Start@2016-04-0 ;End@2016-04-0
+    - [ ] Quantifying: 
+  - [ ] 2-atomicity (#W = )
+    - [ ] Running: Start@2016-04-0 ;End@2016-04-0
+    - [ ] Quantifying: 
+
+### rate = 50
+- [ ] replica = 2
+- [ ] replica = 3
+- [ ] replica = 4
+- [ ] replica = 5
+  - [ ] atomicity (#W = )
+    - [ ] Running: Start@2016-04-0 ;End@2016-04-0
+    - [ ] Quantifying: 
+  - [ ] 2-atomicity (#W = )
+    - [ ] Running: Start@2016-04-0 ;End@2016-04-0
+    - [ ] Quantifying: 
+
+## Atomicity Violations
