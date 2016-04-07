@@ -39,7 +39,7 @@ Replication factor = 5:
 
 - [ ] 3 + 3 > 5 (2-atomicity) (#W = 250,000)
   - [x] Running: Start@2016-04-06 11:30; Done@2016-04-06 21:30
-  - [ ] `Quantifying` (ONI): Start@2016-04-07 10:00; Done@2016-04-07 ???
+  - [ ] `Quantifying` (ONI): Start@2016-04-07 22:30; Done@2016-04-08 ???
 
 - [x] 3 + 2 = 5 (#W = 300,000)
   - [x] Running: Start@2016-04-04 22:00; Done@2016-04-05 09:00
