@@ -16,7 +16,7 @@
 
 - [ ] 2 + 2 > 3 (2-atomicity) (#W = 250,000)
   - [x] Running: Start@2016-04-07 10:00; End@2016-04-07 18:00
-  - [ ] Quantifying (ONI): Start@2016-04-; End@2016-04-
+  - [ ] `Quantifying` (ONI): Start@2016-04-08 09:30; End@2016-04-08 ???
 
 - [x] 1 + 2 = 3 (#W = 250,000)
   - [x] Running: Start@2016-03-29 13:00; End@2016-03-29 21:00
@@ -37,9 +37,9 @@ Replication factor = 5:
   - [x] Running: Start@2016-04-05 10:30; Done@2016-04-06 00:00
   - [x] Quantifying (Not Needed): Start@2016-04-0 ; Done@2016-04-0 
 
-- [ ] 3 + 3 > 5 (2-atomicity) (#W = 250,000)
+- [x] 3 + 3 > 5 (2-atomicity) (#W = 250,000)
   - [x] Running: Start@2016-04-06 11:30; Done@2016-04-06 21:30
-  - [ ] `Quantifying` (ONI): Start@2016-04-07 22:30; Done@2016-04-08 ???
+  - [x] Quantifying (ONI; too many!!!): Start@2016-04-07 22:30; Done@2016-04-08 00:00
 
 - [x] 3 + 2 = 5 (#W = 300,000)
   - [x] Running: Start@2016-04-04 22:00; Done@2016-04-05 09:00
