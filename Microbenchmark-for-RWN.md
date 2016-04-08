@@ -14,9 +14,9 @@
   - [x] Running: Start@2016-04-06 22:30; End@2016-04-07 08:30
   - [x] Quantifying (Not Needed): Start@2016-04-0; End@2016-04-0
 
-- [ ] 2 + 2 > 3 (2-atomicity) (#W = 250,000)
+- [x] 2 + 2 > 3 (2-atomicity) (#W = 250,000)
   - [x] Running: Start@2016-04-07 10:00; End@2016-04-07 18:00
-  - [ ] `Quantifying` (ONI): Start@2016-04-08 09:30; End@2016-04-08 ???
+  - [x] Quantifying (ONI): Start@2016-04-08 09:30; End@2016-04-08 10:00
 
 - [x] 1 + 2 = 3 (#W = 250,000)
   - [x] Running: Start@2016-03-29 13:00; End@2016-03-29 21:00
