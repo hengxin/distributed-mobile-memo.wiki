@@ -40,6 +40,7 @@ Replication factor = 5:
 - [x] 3 + 3 > 5 (2-atomicity) (#W = 250,000)
   - [x] Running: Start@2016-04-06 11:30; Done@2016-04-06 21:30
   - [x] Quantifying (ONI; too many!!!): Start@2016-04-07 22:30; Done@2016-04-08 00:00
+  - [ ] Quantifying (RWN): Start@2016-04-08 ; Done@2016-04-
 
 - [x] 3 + 2 = 5 (#W = 300,000)
   - [x] Running: Start@2016-04-04 22:00; Done@2016-04-05 09:00
