@@ -4,6 +4,12 @@
 
 ### rate = 5
 - [ ] replica = 2
+  - [ ] 2 + 2 `>` 2; atomicity (#W = 450,000)
+    - [ ] Running: Start@2016-04-; End@2016-04-
+    - [ ] Quantifying: 
+  - [ ] 2 + 2 `>` 2; 2-atomicity (#W = 250,000)
+    - [ ] `Running`: Start@2016-04-14 10:30; End@2016-04- ???
+    - [ ] Quantifying: 
 - [ ] replica = 3
   - [x] 2 + 2 `>` 3; atomicity (#W = 450,000)
     - [x] Running: Start@2016-04-12 22:30; End@2016-04-13 09:30
@@ -40,8 +46,8 @@
 
 ### rate = 50
 - [ ] replica = 2
-  - [ ] 2 + 2 `>` 2; atomicity (#W = 450,000)
-    - [ ] `Running`: Start@2016-04-13 21:30; End@2016-04-14 ???
+  - [x] 2 + 2 `>` 2; atomicity (#W = 450,000)
+    - [x] Running: Start@2016-04-13 21:30; End@2016-04-14 08:00
     - [ ] Quantifying: 
   - [x] 2 + 2 `>` 2; 2-atomicity (#W = 250,000)
     - [x] Running: Start@2016-04-13 11:30; End@2016-04-13 21:00
