@@ -3,21 +3,21 @@
 ## Read Latency
 
 ### rate = 5
-- [ ] replica = 2
-  - [ ] 2 + 2 `>` 2; atomicity (#W = 450,000)
-    - [ ] `Running`: Start@2016-04-14 22:00; End@2016-04-15 ???
+- [x] replica = 2
+  - [x] 2 + 2 `>` 2; atomicity (#W = 450,000)
+    - [x] Running: Start@2016-04-14 22:00; End@2016-04-15 09:30
     - [ ] Quantifying: 
   - [x] 2 + 2 `>` 2; 2-atomicity (#W = 250,000)
     - [x] Running: Start@2016-04-14 10:30; End@2016-04-14 21:30
     - [ ] Quantifying: 
-- [ ] replica = 3
+- [x] replica = 3
   - [x] 2 + 2 `>` 3; atomicity (#W = 450,000)
     - [x] Running: Start@2016-04-12 22:30; End@2016-04-13 09:30
     - [ ] Quantifying: 
   - [x] 2 + 2 `>` 3; 2-atomicity (#W = 250,000)
     - [x] Running: Start@2016-04-12 09:30; End@2016-04-12 20:30
     - [ ] Quantifying: 
-- [ ] replica = 4
+- [x] replica = 4
   - [x] 3 + 3 `>` 4; atomicity (#W = 450,000)
     - [x] Running: Start@2016-04-09 11:00; End@2016-04-09 23:00
     - [ ] Quantifying: 
@@ -26,7 +26,7 @@
     - [ ] Quantifying: 
 - [ ] replica = 5
   - [ ] 3 + 3 `>` 5; atomicity (#W = 450,000)
-    - [ ] Running: Start@2016-04-0 ; End@2016-04-0
+    - [ ] `Running`: Start@2016-04-15 12:00; End@2016-04- ???
     - [ ] Quantifying: 
   - [x] 3 + 3 `>` 5; 2-atomicity (#W = 250,000)
     - [x] Running: Start@2016-04-08 11:30; End@2016-04-08 23:00
