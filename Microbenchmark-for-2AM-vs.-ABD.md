@@ -26,7 +26,8 @@
     - [ ] Quantifying: 
 - [ ] replica = 5
   - [ ] 3 + 3 `>` 5; atomicity (#W = 450,000)
-    - [ ] `Running`: Start@2016-04-15 12:00; End@2016-04- ???
+    - [x] Running: Start@2016-04-15 12:00; End@2016-04-16 01:00 (one phone aborted; out of battery)
+    - [ ] Re-Running: Start@2016-04-; End@2016-04-
     - [ ] Quantifying: 
   - [x] 3 + 3 `>` 5; 2-atomicity (#W = 250,000)
     - [x] Running: Start@2016-04-08 11:30; End@2016-04-08 23:00
@@ -70,8 +71,8 @@
   - [ ] atomicity (#W = 450,000)
     - [ ] Running: Start@2016-04-0 ;End@2016-04-0
     - [ ] Quantifying: 
-  - [ ] 2-atomicity (#W = )
-    - [ ] Running: Start@2016-04-0 ;End@2016-04-0
+  - [ ] 2-atomicity (#W = 250,000)
+    - [ ] `Running`: Start@2016-04-16 11:00;End@2016-04-1 ???
     - [ ] Quantifying: 
 
 ## Atomicity Violations
