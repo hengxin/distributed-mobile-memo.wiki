@@ -6,6 +6,7 @@
 - [x] replica = 2
   - [x] 2 + 2 `>` 2; atomicity (#W = 450,000)
     - [x] Running: Start@2016-04-14 22:00; End@2016-04-15 09:30
+    - [ ] `Re-Running`: Start@2016-04-19 10:00; End@2016-04-19 ???
     - [ ] Quantifying: 
   - [x] 2 + 2 `>` 2; 2-atomicity (#W = 250,000)
     - [x] Running: Start@2016-04-14 10:30; End@2016-04-14 21:30
@@ -50,7 +51,7 @@
 - [x] replica = 2
   - [x] 2 + 2 `>` 2; atomicity (#W = 450,000)
     - [x] Running: Start@2016-04-13 21:30; End@2016-04-14 08:00
-    - [ ] `Re-Running`: Start@2016-04-18 21:30; End@2016-04-19 ???
+    - [x] Re-Running: Start@2016-04-18 21:30; End@2016-04-19 08:00
     - [ ] Quantifying: 
   - [x] 2 + 2 `>` 2; 2-atomicity (#W = 250,000)
     - [x] Running: Start@2016-04-13 11:30; End@2016-04-13 21:00
