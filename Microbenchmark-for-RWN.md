@@ -34,37 +34,39 @@
 
 Replication factor = 5:
 - [x] 3 + 3 > 5 (atomicity) (#W = 450,000)
-  - [x] Running: Start@2016-04-05 10:30; Done@2016-04-06 00:00
-  - [x] Quantifying (Not Needed): Start@2016-04-0 ; Done@2016-04-0 
+  - [x] Running: Start@2016-04-05 10:30; End@2016-04-06 00:00
+  - [x] Quantifying (Not Needed): Start@2016-04-0 ; End@2016-04-0 
 
 - [x] 3 + 3 > 5 (2-atomicity) (#W = 250,000)
-  - [x] Running: Start@2016-04-06 11:30; Done@2016-04-06 21:30
-  - [x] Quantifying (ONI; too many!!!): Start@2016-04-07 22:30; Done@2016-04-08 00:00
-  - [x] Quantifying (RWN): Start@2016-04-08 22:30; Done@2016-04-09 05:30
-  - [ ] Re-Run!!!
+  - [x] Running: Start@2016-04-06 11:30; End@2016-04-06 21:30
+  - [x] Quantifying (ONI): Start@2016-04-23 16:00; End@2016-04-23 19:00
+  - [x] Quantifying (RWN): Start@2016-04-08 22:30; End@2016-04-09 05:30
+  - [x] Re-Running: Start@2016-04-23 22:30; End@2016-04-24 07:30
+  - [ ] `Re-Quantifying (ONI)`: Start@2016-04-24 10:30; End@2016-04-24 ???
 
 - [x] 3 + 2 = 5 (#W = 300,000)
-  - [x] Running: Start@2016-04-04 22:00; Done@2016-04-05 09:00
-  - [x] Quantifying (RWN): Start@2016-04-06 21:00; Done@2016-04-07 05:00
+  - [x] Running: Start@2016-04-04 22:00; End@2016-04-05 09:00
+  - [x] Quantifying (RWN): Start@2016-04-06 21:00; End@2016-04-07 05:00
 
 - [x] 2 + 3 = 5 (#W = 210,000  small???)
   - [x] Running: Start@2016-04-01 14:30; End@2016-04-02 00:00
-  - [x] Quantifying: Start@2016-04-02 12:00, Done@2016-04-02 21:30
+  - [x] Quantifying: Start@2016-04-02 12:00; End@2016-04-02 21:30
 
 - [x] 2 + 2 `<` 5 (#W = 250,000)
   - [x] Running: Start@2016-04-02 11:30; End@2016-04-02 21:00
-  - [x] Quantifying: Start@2016-04-02 22:30, Done@2016-04-03 07:30 (not copied)
+  - [x] Quantifying: Start@2016-04-02 22:30, End@2016-04-03 07:30 (not copied)
 
 - [x] 1 + 4 = 5 (#W = 200,000)
   - [x] Running: Start@2016-04-02 23:00; End@2016-04-03 09:00
-  - [x] Quantifying (RWN): Start@2016-04-05 10:00, Done@2016-04-05 18:00
+  - [x] Quantifying (RWN): Start@2016-04-05 10:00, End@2016-04-05 18:00
 
 - [x] 1 + 3 `<` 5 (#W = 210,000)
   - [x] Running: Start@2016-04-03 22:30; End@2016-04-04 09:00
-  - [x] Quantifying: Start@2016-04-05 18:30; Done@2016-04-06 02:30
+  - [x] Quantifying: Start@2016-04-05 18:30; End@2016-04-06 02:30
 
 - [x] 1 + 2 `<` 5 (#W = 210,000)
   - [x] Running: Start@2016-04-04 11:00; End@2016-04-04 20:00
-  - [x] Quantifying (RWN): Start@2016-04-06 11:30; Done@2016-04-06 20:00
+  - [x] Quantifying (RWN): Start@2016-04-06 11:30; End@2016-04-06 20:00
+  - [ ] `Re-Running`: Start@2016-04-24 10:30; End@2016-04-24 ???
 
 # Quorum System
