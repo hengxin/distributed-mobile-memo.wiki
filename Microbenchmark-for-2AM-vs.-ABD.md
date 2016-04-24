@@ -42,8 +42,8 @@
   - [ ] 3 + 3 `>` 4; atomicity (#W = 450,000)
     - [ ] Running: Start@2016-04-; End@2016-04-
     - [ ] Quantifying: 
-  - [ ] 3 + 3 `>` 4; 2-atomicity (#W = 250,000)
-    - [ ] `Running`: Start@2016-04-20 13:30; End@2016-04-
+  - [x] 3 + 3 `>` 4; 2-atomicity (#W = 250,000)
+    - [x] Running: Start@2016-04-20 13:30; End@2016-04-20 21:30
     - [ ] Quantifying: 
 - [ ] replica = 5
   - [ ] atomicity (#W = )
