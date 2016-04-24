@@ -59,6 +59,8 @@ Replication factor = 5:
 - [x] 1 + 4 = 5 (#W = 200,000)
   - [x] Running: Start@2016-04-02 23:00; End@2016-04-03 09:00
   - [x] Quantifying (RWN): Start@2016-04-05 10:00, End@2016-04-05 18:00
+  - [ ] `Re-Running`: Start@2016-04-24 20:00; End@2016-04- ???
+  - [ ] Re-Quantifying: Start@2016-04-; End@2016-04-
 
 - [x] 1 + 3 `<` 5 (#W = 210,000)
   - [x] Running: Start@2016-04-03 22:30; End@2016-04-04 09:00
@@ -67,6 +69,7 @@ Replication factor = 5:
 - [x] 1 + 2 `<` 5 (#W = 210,000)
   - [x] Running: Start@2016-04-04 11:00; End@2016-04-04 20:00
   - [x] Quantifying (RWN): Start@2016-04-06 11:30; End@2016-04-06 20:00
-  - [ ] `Re-Running`: Start@2016-04-24 10:30; End@2016-04-24 ???
+  - [x] Re-Running: Start@2016-04-24 10:30; End@2016-04-24 17:00
+  - [ ] `Re-Quantifying`: Start@2016-04-24 20:00; End@2016-04-24 ???
 
 # Quorum System
