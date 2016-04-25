@@ -47,11 +47,13 @@ Replication factor = 5:
 - [x] 3 + 2 = 5 (#W = 300,000)
   - [x] Running: Start@2016-04-04 22:00; End@2016-04-05 09:00
   - [x] Quantifying (RWN): Start@2016-04-06 21:00; End@2016-04-07 05:00
-  - [ ] `(Re-)Running`: Start@2016-04-25 11:00; End@2016-04-25 ???
+  - [x] (Re-)Running: Start@2016-04-25 11:00; End@2016-04-25 20:30
+  - [x] (Re-)Quantifying: Start@2016-04-26 ???; End@2016-04- ???
 
-- [x] 2 + 3 = 5 (#W = 210,000  small???)
+- [x] 2 + 3 = 5 (#W = 250,000)
   - [x] Running: Start@2016-04-01 14:30; End@2016-04-02 00:00
   - [x] Quantifying: Start@2016-04-02 12:00; End@2016-04-02 21:30
+  - [ ] (Re-)Running: Start@2016-04-25 22:30; End@2016-04-26 ???
 
 - [x] 2 + 2 `<` 5 (#W = 250,000)
   - [x] Running: Start@2016-04-02 11:30; End@2016-04-02 21:00
