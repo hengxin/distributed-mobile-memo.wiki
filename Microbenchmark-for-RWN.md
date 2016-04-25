@@ -42,11 +42,12 @@ Replication factor = 5:
   - [x] Quantifying (ONI): Start@2016-04-23 16:00; End@2016-04-23 19:00
   - [x] Quantifying (RWN): Start@2016-04-08 22:30; End@2016-04-09 05:30
   - [x] Re-Running: Start@2016-04-23 22:30; End@2016-04-24 07:30
-  - [ ] `Re-Quantifying (ONI)`: Start@2016-04-24 10:30; End@2016-04-24 ???
+  - [x] Re-Quantifying (ONI): Start@2016-04-24 10:30; End@2016-04-24 13:00
 
 - [x] 3 + 2 = 5 (#W = 300,000)
   - [x] Running: Start@2016-04-04 22:00; End@2016-04-05 09:00
   - [x] Quantifying (RWN): Start@2016-04-06 21:00; End@2016-04-07 05:00
+  - [ ] `(Re-)Running`: Start@2016-04-25 11:00; End@2016-04-25 ???
 
 - [x] 2 + 3 = 5 (#W = 210,000  small???)
   - [x] Running: Start@2016-04-01 14:30; End@2016-04-02 00:00
@@ -59,8 +60,8 @@ Replication factor = 5:
 - [x] 1 + 4 = 5 (#W = 200,000)
   - [x] Running: Start@2016-04-02 23:00; End@2016-04-03 09:00
   - [x] Quantifying (RWN): Start@2016-04-05 10:00, End@2016-04-05 18:00
-  - [ ] `Re-Running`: Start@2016-04-24 20:00; End@2016-04- ???
-  - [ ] Re-Quantifying: Start@2016-04-; End@2016-04-
+  - [x] Re-Running: Start@2016-04-24 20:00; End@2016-04-25 03:30
+  - [ ] `Re-Quantifying`: Start@2016-04-25 11:00; End@2016-04-25 ???
 
 - [x] 1 + 3 `<` 5 (#W = 210,000)
   - [x] Running: Start@2016-04-03 22:30; End@2016-04-04 09:00
@@ -70,6 +71,6 @@ Replication factor = 5:
   - [x] Running: Start@2016-04-04 11:00; End@2016-04-04 20:00
   - [x] Quantifying (RWN): Start@2016-04-06 11:30; End@2016-04-06 20:00
   - [x] Re-Running: Start@2016-04-24 10:30; End@2016-04-24 17:00
-  - [ ] `Re-Quantifying`: Start@2016-04-24 20:00; End@2016-04-24 ???
+  - [x] Re-Quantifying: Start@2016-04-24 20:00; End@2016-04-25 05:00
 
 # Quorum System
