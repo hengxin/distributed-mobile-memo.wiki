@@ -26,11 +26,11 @@
   - [x] Running: Start@2016-03-31 10:00; End@2016-03-31 18:00
   - [x] Quantifying: Start@2016-03-31 20:00; End@2016-03-31 22:00
 
-- [x] 1 + 1 < 3 (#W = 250,000)
+- [x] 1 + 1 `<` 3 (#W = 250,000)
   - [x] Running: Start@2016-03-31 18:30; End@2016-04-01 02:00
   - [x] Quantifying: Start@2016-04-01 10:00; End@2016-04-01 12:00
-  - [ ] `(Re-)Running`: Start@2016-04-26 10:30; End@2016-04-26 ???
-  - [ ] (Re-)Quantifying: Start@2016-04-??? ; End@2016-04- ???
+  - [x] (Re-)Running: Start@2016-04-26 10:30; End@2016-04-26 18:00
+  - [ ] `(Re-)Quantifying`: Start@2016-04-26 19:00 ; End@2016-04-26 ???
 
 ## Replica Factor = 5
 
