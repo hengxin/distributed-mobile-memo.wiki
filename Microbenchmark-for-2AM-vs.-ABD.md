@@ -88,10 +88,10 @@
 ## Atomicity Violations
 
 ### Replica factor = 5
-- [ ] d = 10
-  - `Re-Quantifying`: Start@2016-04-26 14:00; End@2016-04-26 ???
+- [x] d = 10
+  - Re-Quantifying: Start@2016-04-26 14:00; End@2016-04-26 15:00
 - [ ] `d = 20`
-  - Re-Quantifying: Start@2016-04-; End@2016-04-
+  - `Re-Quantifying`: Start@2016-04-16:00; End@2016-04- ???
 - [ ] `d = 50`
   - Re-Quantifying: Start@2016-04-; End@2016-04-
 - [ ] `d = 100`
