@@ -86,3 +86,25 @@
     - [ ] Quantifying: 
 
 ## Atomicity Violations
+
+### Replica factor = 5
+- [ ] d = 10
+  - `Re-Quantifying`: Start@2016-04-26 14:00; End@2016-04-26 ???
+- [ ] `d = 20`
+  - Re-Quantifying: Start@2016-04-; End@2016-04-
+- [ ] `d = 50`
+  - Re-Quantifying: Start@2016-04-; End@2016-04-
+- [ ] `d = 100`
+  - Re-Quantifying: Start@2016-04-; End@2016-04-
+- [ ] `d = 200`
+  - Re-Quantifying: Start@2016-04-; End@2016-04-
+
+### d = 50ms
+- [ ] replica = 2
+  - Re-Quantifying: Start@2016-04-; End@2016-04-
+- [ ] replica = 3
+  - Re-Quantifying: Start@2016-04-; End@2016-04-
+- [ ] replica = 4
+  - Re-Quantifying: Start@2016-04-; End@2016-04-
+- [ ] replica = 5
+  - Re-Quantifying: Start@2016-04-; End@2016-04-
