@@ -90,13 +90,13 @@
 ### Replica factor = 5
 - [x] d = 10
   - Re-Quantifying: Start@2016-04-26 14:00; End@2016-04-26 15:00
-- [ ] `d = 20`
-  - `Re-Quantifying`: Start@2016-04-16:00; End@2016-04- ???
-- [ ] `d = 50`
+- [x] d = 20
+  - Re-Quantifying: Start@2016-04-16:00; End@2016-04- ???
+- [ ] d = 50
   - Re-Quantifying: Start@2016-04-; End@2016-04-
-- [ ] `d = 100`
+- [ ] d = 100
   - Re-Quantifying: Start@2016-04-; End@2016-04-
-- [ ] `d = 200`
+- [ ] d = 200
   - Re-Quantifying: Start@2016-04-; End@2016-04-
 
 ### d = 50ms
