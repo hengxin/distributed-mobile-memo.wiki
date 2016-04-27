@@ -21,6 +21,7 @@
 - [x] 1 + 2 = 3 (#W = 250,000)
   - [x] Running: Start@2016-03-29 13:00; End@2016-03-29 21:00
   - [x] Quantifying: Start@2016-03-29 22:00; End@2016-03-29 24:00
+  - [ ] `(Re-)`Running: Start@2016-04-27 10:00; End@2016-04-27 ???
 
 - [x] 2 + 1 = 3
   - [x] Running: Start@2016-03-31 10:00; End@2016-03-31 18:00
@@ -30,7 +31,7 @@
   - [x] Running: Start@2016-03-31 18:30; End@2016-04-01 02:00
   - [x] Quantifying: Start@2016-04-01 10:00; End@2016-04-01 12:00
   - [x] (Re-)Running: Start@2016-04-26 10:30; End@2016-04-26 18:00
-  - [ ] `(Re-)Quantifying`: Start@2016-04-26 19:00 ; End@2016-04-26 ???
+  - [x] (Re-)Quantifying: Start@2016-04-26 19:00; End@2016-04-26 21:00
 
 ## Replica Factor = 5
 
