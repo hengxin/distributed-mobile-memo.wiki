@@ -50,7 +50,9 @@ Replication factor = 5:
   - [x] Re-Running: Start@2016-04-23 22:30; End@2016-04-24 07:30
   - [x] Re-Quantifying (ONI): Start@2016-04-24 10:30; End@2016-04-24 13:00
   - [x] Re-Running: Start@2016-04-27 22:00; End@2016-04-28 06:30
-  - [ ] `Re-Quantifying (ONI)`: Start@2016-04-28 10:00 ; End@2016-04-28 ???
+  - [x] Re-Quantifying (ONI): Start@2016-04-28 10:00; End@2016-04-28 12:00
+  - [ ] Re-Running: Start@2016-04-28 ; End@2016-04- ???
+  - [ ] Re-Quantifying (ONI): Start@2016-04-; End@2016-04-
 
 - [x] 3 + 2 = 5 (#W = 300,000)
   - [x] Running: Start@2016-04-04 22:00; End@2016-04-05 09:00
