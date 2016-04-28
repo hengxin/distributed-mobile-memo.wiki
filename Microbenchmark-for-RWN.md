@@ -33,8 +33,8 @@
   - [x] Quantifying: Start@2016-04-01 10:00; End@2016-04-01 12:00
   - [x] (Re-)Running: Start@2016-04-26 10:30; End@2016-04-26 18:00
   - [x] (Re-)Quantifying: Start@2016-04-26 19:00; End@2016-04-26 21:00
-  - [ ] `(Re-)Running`: Start@2016-04-28 10:00; End@2016-04- ???
-  - [ ] (Re-)Quantifying: Start@2016-04-; End@2016-04-
+  - [x] (Re-)Running: Start@2016-04-28 10:00; End@2016-04-28 18:00
+  - [ ] `(Re-)Quantifying`: Start@2016-04-28 18:00; End@2016-04-28 ???
 
 ## Replica Factor = 5
 
