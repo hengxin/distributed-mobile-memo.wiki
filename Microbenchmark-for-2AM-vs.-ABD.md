@@ -99,6 +99,54 @@
 - [ ] d = 200
   - Re-Quantifying: Start@2016-04-; End@2016-04-
 
+### d = 0ms (meaning no additional delays): for minor revision (Table 3)
+- [x] replica = 2 (#W = 210,000)
+  - [x] Running: Start@2016-06-27 19:00; End@2016-06-28 03:30
+  - [x] Quantifying: Start@2016-06-28 10:00; End@2016-06-28 10:10
+  - [x] Running (#W = 220,000): Start@2016-07-04 10:00; End@2016-07-04 17:00
+  - [x] Quantifying: Start@2016-07-04 19:00; End@2017-07-04 19:10
+- [x] replica = 3 (#W = 210,000)
+  - [x] Running: Start@2016-06-27 10:00; End@2016-06-27 17:30
+  - [x] Quantifying: Start@2016-06-27 19:00; End@2016-06-27 19:30
+  - [x] Running (#W = 250,000): Start@2016-07-03 11:00; End@2016-07-03 18:00
+  - [x] Quantifying: Start@2016-07-03 20:40; End@2017-07-03 21:20
+- [x] replica = 4 (#W = 210,000)
+  - [x] Running: Start@2016-06-26 21:00; End@2016-06-27 05:30
+  - [x] Quantifying: Start@2016-06-27 10:00; End@2016-06-27 11:00
+  - [x] Running (#W = 250,000): Start@2016-07-02 22:00; End@2016-07-03 05:30
+  - [x] Quantifying: Start@2016-07-03 11:00; End@2017-07-03 12:20
+- [x] replica = 5 (#W = 210,000)
+  - [x] Running: Start@2016-06-29 11:30; End@2016-06-29 20:30
+  - [x] Quantifying: Start@2016-06-29 22:00; End@2016-06-30 00:00
+  - [x] Running: Start@2016-07-01 10:30; End@2016-07-01 19:30
+  - [x] Quantifying: Start@2016-07-01 22:30; End@2016-07-02 00:30
+  - [x] Running: Start@2016-07-01 22:30; End@2016-07-02 07:00
+  - [x] Quantifying: Start@2016-07-02 11:00; End@2016-07-02 13:00
+  - [x] Running (#W = 250,000): Start@2016-07-02 10:30; End@2016-07-02 19:30
+  - [x] Quantifying: Start@2016-07-02 22:00; End@2016-07-03 00:30
+  - [x] Running (#W = 250,000): Start@2016-07-06 15:00; End@2016-07-07 00:30
+  - [x] Quantifying: Start@2016-07-07 09:30; End@2016-07-07 12:30
+  - [x] Running (#W = 240,000): Start@2016-07-07 09:30; End@2016-07-07 18:00
+  - [x] Quantifying: Start@2016-07-07 19:30; End@2016-07-07 22:30
+  - [x] Running (#W = 220,000): Start@2016-07-07 19:30; End@2016-07-08 05:00
+  - [x] Quantifying: Start@2016-07-08 09:30; End@2016-07-08 12:00
+  - [x] Running (#W = 220,000): Start@2016-07-08 09:30; End@2016-07-08 19:00
+  - [x] Quantifying: Start@2016-07-08 20:00; End@2016-07-08 11:00
+  - [x] Running (#W = 220,000): Start@2016-07-08 20:00; End@2016-07-09 05:00
+  - [x] Quantifying: Start@2016-07-09 09:00; End@2016-07-09 12:00
+  - [x] Running (#W = 220,000): Start@2016-07-09 09:00; End@2016-07-09 18:00
+  - [ ] name: `3+3greater5;2016-07-09;0ms;rate50;200000;replica5;w22000(2)`
+  - [ ] Quantifying: Start@2016-; End@2016-
+
+### d = 50ms
+- [ ] replica = 2
+  - Re-Quantifying: Start@2016-04-; End@2016-04-
+- [ ] replica = 3
+  - Re-Quantifying: Start@2016-04-; End@2016-04-
+- [ ] replica = 4
+  - Re-Quantifying: Start@2016-04-; End@2016-04-
+- [ ] replica = 5
+  - Re-Quantifying: Start@2016-04-; End@2016-04-
 ### d = 50ms
 - [ ] replica = 2
   - Re-Quantifying: Start@2016-04-; End@2016-04-

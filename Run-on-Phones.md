@@ -1,3 +1,10 @@
+## To Inject Additional Communication Delays
+
+*Note:* This has been hard-coded in the method `onReceive(msg)` of the class `AtomicityMessagingService`.
+Therefore, you have to change the source code as you need and then compile the project. 
+
+- [ ] Option for `Additional delay` on GUI.
+
 ## To Launch `dmm`
 > *Refer to [Running on a device](http://developer.android.com/tools/building/building-studio.html#RunningOnDeviceStudio).*
 
